@@ -34,7 +34,7 @@ const fallbackSchedule = {
     { time: "7:15 PM", level: "L4", count: 5 }
   ],
   "周二": [
-    { time: "5:00 PM", level: "PRIVATE", count: 1, note: "1-on-1" },
+    { time: "5:00 PM", level: "PRIVATE", count: 1 },
     { time: "5:50 PM", level: "L4", count: 5 },
     { time: "6:00 PM", level: "L2", count: 4 },
     { time: "7:00 PM", level: "L3", count: 5 }

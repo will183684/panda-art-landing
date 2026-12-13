@@ -62,8 +62,7 @@
       "time": "5:00 PM",
       "subject": "画画",
       "count": 1,
-      "level": "PRIVATE",
-      "note": "1-on-1"
+      "level": "PRIVATE"
     },
     {
       "dow": 2,
@@ -99,8 +98,7 @@
       "time": "5:30 PM",
       "subject": "画画",
       "count": 1,
-      "level": "PRIVATE",
-      "note": "1-on-1"
+      "level": "PRIVATE"
     },
     {
       "dow": 4,

@@ -42,7 +42,7 @@ function levelFields(level) {
   if (/^L[1-6]$/.test(level)) return { level };
   if (level === "彩铅") return { level: "L6", colorKey: "COLOR_PENCIL", badge: "彩铅" };
   if (level === "素描") return { level: "L6", colorKey: "SKETCH", badge: "素描" };
-  if (/^private$/i.test(level)) return { level: "PRIVATE", note: "1-on-1" };
+  if (/^private$/i.test(level)) return { level: "PRIVATE" };
   return null;
 }
 
