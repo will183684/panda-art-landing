@@ -1094,3 +1094,8 @@ body[data-active-tab="chinese"] [data-tab="art"] { display: none !important; }
   .class-content .badge { float: right; margin: 0; padding: 1px 6px; }
 }
 .intro-video-wide{aspect-ratio:16/9}
+
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#writing-class .photo-grid{grid-template-columns:repeat(3,1fr)}
+.photo-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+@media (max-width:640px){.photo-grid,#writing-class .photo-grid{grid-template-columns:repeat(2,1fr)}}
