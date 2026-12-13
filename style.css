@@ -1099,3 +1099,7 @@ body[data-active-tab="chinese"] [data-tab="art"] { display: none !important; }
 #writing-class .photo-grid{grid-template-columns:repeat(3,1fr)}
 .photo-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
 @media (max-width:640px){.photo-grid,#writing-class .photo-grid{grid-template-columns:repeat(2,1fr)}}
+
+.more-feedback{margin-top:16px;text-align:center}
+.more-feedback summary{display:inline-block;cursor:pointer;padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:750}
+.more-feedback .testimonial-wall{margin-top:16px;text-align:left}
