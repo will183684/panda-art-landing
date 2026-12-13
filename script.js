@@ -21,7 +21,7 @@ const LEVEL_LABELS = {
   L6: "L6",
   COLOR_PENCIL: "彩铅",
   SKETCH: "素描",
-  PRIVATE: "Private / 1-on-1"
+  PRIVATE: "Private"
 };
 
 // 兜底课表：schedule.json 读不到时才用。正常情况下以 schedule.json 为准（scripts/sync-schedule.mjs 生成）。

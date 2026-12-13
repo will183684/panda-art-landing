@@ -1082,3 +1082,14 @@ body[data-active-tab="chinese"] [data-tab="art"] { display: none !important; }
 .writing-grid-teacher img{aspect-ratio:3/4}
 .writing-card figcaption{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding:0 4px;font-size:14px}
 @media (max-width:640px){.writing-grid{grid-template-columns:1fr}}
+
+/* 电脑端：整周排成一行、卡片压缩，方便截图发微信 */
+@media (min-width: 981px) {
+  .course-layout { grid-template-columns: 1fr; }
+  .schedule-side { position: static; grid-template-columns: repeat(3, 1fr); }
+  .schedule-board { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; align-items: start; }
+  .day-col { padding: 8px; }
+  .day-title { font-size: 15px; padding-bottom: 6px; margin-bottom: 8px; }
+  .class-card { min-height: 0; padding: 7px 8px 8px; margin-bottom: 6px; border-radius: 12px; line-height: 1.35; }
+  .class-content .badge { float: right; margin: 0; padding: 1px 6px; }
+}
