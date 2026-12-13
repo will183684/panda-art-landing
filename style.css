@@ -1093,3 +1093,4 @@ body[data-active-tab="chinese"] [data-tab="art"] { display: none !important; }
   .class-card { min-height: 0; padding: 7px 8px 8px; margin-bottom: 6px; border-radius: 12px; line-height: 1.35; }
   .class-content .badge { float: right; margin: 0; padding: 1px 6px; }
 }
+.intro-video-wide{aspect-ratio:16/9}
