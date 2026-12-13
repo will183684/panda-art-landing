@@ -1072,3 +1072,13 @@ body[data-active-tab="chinese"] [data-tab="art"] { display: none !important; }
 .stage-level{color:var(--c);font-weight:800;margin-bottom:6px}
 #literacy .curriculum-diagram{display:block;width:100%;margin-top:14px}
 .diagram-hint{text-align:center;font-size:13px;opacity:.7;margin-top:6px}
+
+.writing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.writing-grid-teacher{max-width:760px;margin:0 auto}
+.writing-sub{text-align:center;margin:28px 0 14px}
+.writing-card{margin:0;background:#fff;border:1px solid #e4d9bd;border-radius:16px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.writing-card a{display:block;border:2px solid #b9483b;outline:1px solid #b9483b;outline-offset:3px;margin:3px;padding:8px;background:#fbf8ef}
+.writing-card img{display:block;width:100%;aspect-ratio:7/5;object-fit:contain}
+.writing-grid-teacher img{aspect-ratio:3/4}
+.writing-card figcaption{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding:0 4px;font-size:14px}
+@media (max-width:640px){.writing-grid{grid-template-columns:1fr}}
