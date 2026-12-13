@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T07:40:58.026Z",
+  "generatedAt": "2026-12-13T01:06:08.152Z",
   "classes": [
     {
       "dow": 0,
@@ -25,7 +25,7 @@
       "start": "18:00",
       "time": "6:00 PM",
       "subject": "画画",
-      "count": 5,
+      "count": 4,
       "level": "L3"
     },
     {
@@ -71,14 +71,14 @@
       "start": "17:55",
       "time": "5:55 PM",
       "subject": "画画",
-      "count": 5,
+      "count": 4,
       "level": "L4"
     },
     {
       "dow": 2,
       "day": "周二",
-      "start": "18:00",
-      "time": "6:00 PM",
+      "start": "18:05",
+      "time": "6:05 PM",
       "subject": "画画",
       "count": 5,
       "level": "L2"
@@ -89,17 +89,18 @@
       "start": "19:00",
       "time": "7:00 PM",
       "subject": "画画",
-      "count": 4,
+      "count": 3,
       "level": "L3"
     },
     {
       "dow": 3,
       "day": "周三",
-      "start": "18:00",
-      "time": "6:00 PM",
+      "start": "17:30",
+      "time": "5:30 PM",
       "subject": "画画",
-      "count": 2,
-      "level": "L5"
+      "count": 1,
+      "level": "PRIVATE",
+      "note": "1-on-1"
     },
     {
       "dow": 4,
@@ -109,16 +110,6 @@
       "subject": "画画",
       "count": 2,
       "level": "L6"
-    },
-    {
-      "dow": 4,
-      "day": "周四",
-      "start": "18:00",
-      "time": "6:00 PM",
-      "subject": "画画",
-      "count": 1,
-      "level": "PRIVATE",
-      "note": "1-on-1"
     },
     {
       "dow": 4,
@@ -159,6 +150,15 @@
       "level": "L6",
       "colorKey": "COLOR_PENCIL",
       "badge": "彩铅"
+    },
+    {
+      "dow": 6,
+      "day": "周六",
+      "start": "16:30",
+      "time": "4:30 PM",
+      "subject": "画画",
+      "count": 2,
+      "level": "L5"
     }
   ]
 }
